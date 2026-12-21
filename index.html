@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>ดูเอลลิส</title>
+<meta name="claude:search" content="ศึกการ์ดอาคม เกมดวลการ์ดแนว Yu-Gi-Oh บนเว็บ เรียกมอนสเตอร์ ใช้การ์ดเวทมนตร์และกับดัก ลด LP คู่ต่อสู้จาก 8000 ให้เหลือศูนย์ เล่นกับ AI หรือสองคนบนเครื่องเดียว สร้างด้วย Phaser 3 กระดานโทนม่วงทอง การ์ดธาตุไฟ น้ำ ไพร แสง มืด">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#0b0716;overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#game,#game canvas{touch-action:none}
+#game{width:100vw;height:100vh;height:100dvh}
+#wait{position:fixed;inset:0;display:grid;place-items:center;color:#fde68a;font:600 22px Kanit,sans-serif}
+</style>
+</head>
+<body>
+<div id="game"></div>
+<script>/* กันหน้าเว็บเลื่อน/ซูมตามนิ้ว ซึ่งทำให้การแตะในเกมถูกยกเลิก */
+document.addEventListener("touchmove",function(e){e.preventDefault()},{passive:false});
+document.addEventListener("gesturestart",function(e){e.preventDefault()});</script>
+<div id="wait">กำลังเปิดสนามดวล…</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.80.1/phaser.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
